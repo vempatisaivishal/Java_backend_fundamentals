@@ -1,0 +1,1 @@
+Package name should be same for the test and normal folder
